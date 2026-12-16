@@ -13,4 +13,4 @@ TypeScript, Python, GitHub Actions
 
 ## Portfolio
 
-https://dr-jeremiahkiiru.github.io/jeremiah-kiru-portfolio/
+https://dr-jeremiahkiiru.github.io/
